@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T20:58:19Z",
- "count": 54,
+ "generated": "2026-11-28T23:27:12Z",
+ "count": 55,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -18,18 +18,6 @@
  "ratings": {
   "dracula": [
    {
-    "key": "4de19fba3bc7:RToWin",
-    "name": "RToWin",
-    "shown": "RToWin",
-    "rating": 1765.74,
-    "deviation": 278.99,
-    "volatility": 0.089999,
-    "games": 5,
-    "wins": 4,
-    "losses": 1,
-    "last_played": "2026-11-03T21:35:34Z"
-   },
-   {
     "key": "4de19fba3bc7:RToWinLots",
     "name": "RToWinLots",
     "shown": "RToWinLots",
@@ -40,6 +28,18 @@
     "wins": 1,
     "losses": 0,
     "last_played": "2026-09-24T19:49:07Z"
+   },
+   {
+    "key": "4de19fba3bc7:RToWin",
+    "name": "RToWin",
+    "shown": "RToWin",
+    "rating": 1574.16,
+    "deviation": 260.5,
+    "volatility": 0.090012,
+    "games": 6,
+    "wins": 4,
+    "losses": 2,
+    "last_played": "2026-11-28T23:26:03Z"
    },
    {
     "key": "c84fc3bcadac:Tarvalar",
@@ -128,6 +128,18 @@
     "last_played": "2026-11-25T22:24:16Z"
    },
    {
+    "key": "6e9f4090d4fc:Snuffaluffagus",
+    "name": "Snuffaluffagus",
+    "shown": "Snuffaluffagus",
+    "rating": 1801.48,
+    "deviation": 337.58,
+    "volatility": 0.09001,
+    "games": 2,
+    "wins": 1,
+    "losses": 1,
+    "last_played": "2026-11-28T23:26:03Z"
+   },
+   {
     "key": "7943899353ba:Geo_",
     "name": "Geo_",
     "shown": "Geo_",
@@ -150,18 +162,6 @@
     "wins": 1,
     "losses": 0,
     "last_played": "2026-11-11T22:25:41Z"
-   },
-   {
-    "key": "6e9f4090d4fc:Snuffaluffagus",
-    "name": "Snuffaluffagus",
-    "shown": "Snuffaluffagus",
-    "rating": 1392.15,
-    "deviation": 398.97,
-    "volatility": 0.089996,
-    "games": 1,
-    "wins": 0,
-    "losses": 1,
-    "last_played": "2026-10-17T23:11:09Z"
    },
    {
     "key": "706148f331c9:Fangs of Fire",
@@ -210,6 +210,48 @@
   }
  },
  "games": [
+  {
+   "id": "20261128T232603Z-14c672c0",
+   "received_at_utc": "2026-11-28T23:26:03.672Z",
+   "database": "casual",
+   "file": "Snuffaluffagus_Vs_Rtowin_VanillaPlus_2026-11-28_23-26-03.fod",
+   "hunters": "Snuffaluffagus",
+   "dracula": "RToWin",
+   "winner_side": "Hunters",
+   "winner_players": "Snuffaluffagus",
+   "loser_players": "RToWin",
+   "influence": 7,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 16,
+   "score": -8,
+   "game_type": "Network",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Dark Call draws an event card; Trail slides before Dracula moves",
+   "mod_house_rules": "",
+   "has_ai": false,
+   "save_version": 40,
+   "mod_version": "0.138.0",
+   "config_code": "8CD074",
+   "preset": "Vanilla+",
+   "identifier": "ea534d2b-3583-46bf-bcdd-9129c99464bf",
+   "log_sha256": "75044263684cb4b26f4ced6562dc8f9b8a49761a33192e06ca41adf2c68cb96c",
+   "ended_at_utc": "2026-11-28T23:25:55Z",
+   "action_count": 731,
+   "hunter_player_ids": "6e9f4090d4fc",
+   "dracula_player_id": "4de19fba3bc7",
+   "tournament": "",
+   "rating": {
+    "dracula": [
+     1765.74,
+     1574.16
+    ],
+    "hunter": [
+     1392.15,
+     1801.48
+    ]
+   }
+  },
   {
    "id": "20261128T122842Z-20f1740c",
    "received_at_utc": "2026-11-28T12:28:42.385Z",
