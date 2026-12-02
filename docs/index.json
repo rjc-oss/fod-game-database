@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T21:17:22Z",
- "count": 58,
+ "generated": "2026-12-02T16:06:22Z",
+ "count": 59,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -66,6 +66,18 @@
     "last_played": "2026-10-12T18:42:13Z"
    },
    {
+    "key": "c007f52f206e:Darioab",
+    "name": "Darioab",
+    "shown": "Darioab",
+    "rating": 1378.86,
+    "deviation": 374.0,
+    "volatility": 0.089995,
+    "games": 1,
+    "wins": 0,
+    "losses": 1,
+    "last_played": "2026-12-02T16:03:33Z"
+   },
+   {
     "key": "ff218fc38d41:AndreZot",
     "name": "AndreZot",
     "shown": "AndreZot",
@@ -119,13 +131,13 @@
     "key": "4de19fba3bc7:RToWin",
     "name": "RToWin",
     "shown": "RToWin",
-    "rating": 1818.67,
-    "deviation": 251.0,
-    "volatility": 0.090019,
-    "games": 6,
-    "wins": 5,
+    "rating": 1866.18,
+    "deviation": 237.99,
+    "volatility": 0.090015,
+    "games": 7,
+    "wins": 6,
     "losses": 1,
-    "last_played": "2026-11-25T22:24:16Z"
+    "last_played": "2026-12-02T16:03:33Z"
    },
    {
     "key": "6e9f4090d4fc:Snuffaluffagus",
@@ -210,6 +222,48 @@
   }
  },
  "games": [
+  {
+   "id": "20261202T160333Z-d545a384",
+   "received_at_utc": "2026-12-02T16:03:33.978Z",
+   "database": "casual",
+   "file": "Rtowin_Vs_Darioab_Custom_2026-12-02_16-03-33.fod",
+   "hunters": "RToWin",
+   "dracula": "Darioab",
+   "winner_side": "Hunters",
+   "winner_players": "RToWin",
+   "loser_players": "Darioab",
+   "influence": 2,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 15,
+   "score": -13,
+   "game_type": "Network",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Dark Call draws an event card; Trail slides before Dracula moves",
+   "mod_house_rules": "",
+   "has_ai": false,
+   "save_version": 40,
+   "mod_version": "0.138.0",
+   "config_code": "A0AF40",
+   "preset": "Custom",
+   "identifier": "7a012e50-2080-445d-9b8c-2c585088ad54",
+   "log_sha256": "ee43db531c6c0c1c892221092b362612d9ec8b6d5c49e93a0262b3a44efc1ce8",
+   "ended_at_utc": "2026-12-02T16:03:28Z",
+   "action_count": 628,
+   "hunter_player_ids": "4de19fba3bc7",
+   "dracula_player_id": "c007f52f206e",
+   "tournament": "",
+   "rating": {
+    "dracula": [
+     1500.0,
+     1378.86
+    ],
+    "hunter": [
+     1818.67,
+     1866.18
+    ]
+   }
+  },
   {
    "id": "20261129T153923Z-7a108776",
    "received_at_utc": "2026-11-29T15:39:23.777Z",
