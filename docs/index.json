@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T01:53:43Z",
- "count": 59,
+ "generated": "2026-12-05T03:35:31Z",
+ "count": 60,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -222,6 +222,39 @@
   }
  },
  "games": [
+  {
+   "id": "20261205T033420Z-f931414a",
+   "received_at_utc": "2026-12-05T03:34:20.708Z",
+   "database": "casual",
+   "file": "Snuffleupagus_Snuffaluffagus_Vs_Dracula_Modded_2026-12-05_03-34-20.fod",
+   "hunters": "Snuffleupagus & Snuffaluffagus",
+   "dracula": "Dracula",
+   "winner_side": "Hunters",
+   "winner_players": "Snuffleupagus & Snuffaluffagus",
+   "loser_players": "Dracula",
+   "influence": 3,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 8,
+   "score": -12,
+   "game_type": "Local",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Dark Call draws an event card; Trail slides before Dracula moves",
+   "mod_house_rules": "Revised Consecrated Ground; Advanced Dracula AI",
+   "has_ai": true,
+   "save_version": 40,
+   "mod_version": "0.138.0",
+   "config_code": "F6ED55",
+   "preset": "Modded",
+   "identifier": "85dfdb51-7075-4c04-bcfa-fc2f73e317d1",
+   "log_sha256": "a2a56cb592b4311a88088588309072df2d2b73a3343b86773bb71b3375bee60b",
+   "ended_at_utc": "2026-12-05T03:34:17Z",
+   "action_count": 380,
+   "hunter_player_ids": "",
+   "dracula_player_id": "",
+   "tournament": "",
+   "rating": null
+  },
   {
    "id": "20261202T160333Z-d545a384",
    "received_at_utc": "2026-12-02T16:03:33.978Z",

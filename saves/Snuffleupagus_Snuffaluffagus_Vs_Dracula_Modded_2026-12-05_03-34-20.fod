@@ -1,0 +1,5311 @@
+{
+  "$type": "FuryOfDracula.Core.PersistentGameState, Assembly-CSharp",
+  "Config": {
+    "$type": "FuryOfDracula.Core.GameConfig, Assembly-CSharp",
+    "AdvancedRules": {
+      "$type": "FuryOfDracula.Core.AdvancedRules, Assembly-CSharp",
+      "PowerCardsConfig": 31,
+      "FreePlacement": true,
+      "RumourTokens": true,
+      "Lairs": true
+    },
+    "HouseRules": {
+      "$type": "FuryOfDracula.Core.HouseRules, Assembly-CSharp",
+      "_powerCardsPlayLimits": {
+        "$type": "System.Collections.Generic.Dictionary`2[[FuryOfDracula.Core.AdvancedRules+PowerCards, Assembly-CSharp],[System.Int32, mscorlib]], mscorlib",
+        "16777216": 1,
+        "1073741824": 1
+      },
+      "DraculaLandToSeaDamage": 2,
+      "DraculaSeaToSeaDamage": 1,
+      "FODInfluence": 3,
+      "FODAllowedSeaHideoutCount": 6,
+      "RumourTokenInfluence": 3,
+      "DarkCallDrawEventCard": true,
+      "DraculaCantSeeMarkers": false,
+      "SlideTrailBeforeMovingDracula": true,
+      "ForbidWolfFormOnConsecratedGround": false,
+      "RemoveRumourTokensWhenNoEncounters": false
+    },
+    "DebugConfig": null,
+    "GameType": 0,
+    "Players": {
+      "$type": "FuryOfDracula.Core.PlayerConfig[], Assembly-CSharp",
+      "$values": [
+        {
+          "$type": "FuryOfDracula.Core.PlayerConfig, Assembly-CSharp",
+          "Type": 0,
+          "AIDifficultyIndex": 0,
+          "LocalGamePlayerID": 0,
+          "PlayerName": "Snuffleupagus",
+          "IsLoggedInPlayer": true,
+          "OnlineID": null
+        },
+        {
+          "$type": "FuryOfDracula.Core.PlayerConfig, Assembly-CSharp",
+          "Type": 0,
+          "AIDifficultyIndex": 0,
+          "LocalGamePlayerID": 0,
+          "PlayerName": "Snuffleupagus",
+          "IsLoggedInPlayer": true,
+          "OnlineID": null
+        },
+        {
+          "$type": "FuryOfDracula.Core.PlayerConfig, Assembly-CSharp",
+          "Type": 0,
+          "AIDifficultyIndex": 0,
+          "LocalGamePlayerID": 0,
+          "PlayerName": "Snuffleupagus",
+          "IsLoggedInPlayer": true,
+          "OnlineID": null
+        },
+        {
+          "$type": "FuryOfDracula.Core.PlayerConfig, Assembly-CSharp",
+          "Type": 0,
+          "AIDifficultyIndex": 0,
+          "LocalGamePlayerID": 0,
+          "PlayerName": "Snuffaluffagus",
+          "IsLoggedInPlayer": true,
+          "OnlineID": null
+        },
+        {
+          "$type": "FuryOfDracula.Core.PlayerConfig, Assembly-CSharp",
+          "Type": 1,
+          "AIDifficultyIndex": 0,
+          "LocalGamePlayerID": 0,
+          "PlayerName": "Dracula",
+          "IsLoggedInPlayer": false,
+          "OnlineID": null
+        }
+      ]
+    },
+    "StartingPlayerIds": {
+      "$type": "System.String[], mscorlib",
+      "$values": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "GameID": "2026/12/04 22:12:48.135",
+    "Seed": -1547897542
+  },
+  "ActionLog": {
+    "$type": "FuryOfDracula.Core.GameActionLog, Assembly-CSharp",
+    "_actions": {
+      "$type": "System.Collections.Generic.List`1[[FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2399476319,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterPlacementAction, Assembly-CSharp",
+            "LocationID": 58,
+            "UID": 0,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2945076582,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterPlacementAction, Assembly-CSharp",
+            "LocationID": 34,
+            "UID": 1,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3951352446,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterPlacementAction, Assembly-CSharp",
+            "LocationID": 33,
+            "UID": 2,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1786283975,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterPlacementAction, Assembly-CSharp",
+            "LocationID": 58,
+            "UID": 3,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2298344592,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPlacementAction, Assembly-CSharp",
+            "LocationID": 60,
+            "UID": 4,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3630794787,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 5,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2529214765,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 6,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2254656539,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 33,
+            "UID": 7,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 8,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 9,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 10,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 11,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 12,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 13,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 14,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4193010781,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 15,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2684546546,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 16,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2684546546,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 17,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2038653196,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 18,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2038653196,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 19,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2243275580,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 20,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2243275580,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 21,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2243275580,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 0,
+            "EventCardTrade": false,
+            "UID": 22,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 3,
+            "TradeEventCards": false,
+            "Choice": true,
+            "UID": 23,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2243275580,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27,
+                32,
+                34
+              ]
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                5,
+                15
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIdx": 3,
+            "TradeeIdx": 0,
+            "CurrentProposerIdx": 3,
+            "OtherProposerIdx": 0,
+            "TradedEventCards": false,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 24,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27,
+                32,
+                34
+              ]
+            },
+            "TraderOwnedEventCardIDs": null,
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                5,
+                15
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedEventCardIDs": null,
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeIdx": 0,
+            "TradedEventCards": false,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 25,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 26,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 27,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 28,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 414755405,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 29,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3395024495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 30,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3395024495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 31,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 9
+            },
+            "FromLocationId": 60,
+            "ToLocationId": 51,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 32,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 33,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 34,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 35,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 36,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1957040495,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 37,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2787994853,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 38,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2787994853,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": -595,
+            "PlayTriggers": 2048,
+            "UID": 39,
+            "IsCancel": true,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2717352739,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 40,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 33,
+            "UID": 41,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 42,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                3
+              ]
+            },
+            "UID": 43,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 44,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 45,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 46,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 47,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 48,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 49,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 50,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1239127046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 51,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1541974585,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 52,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1541974585,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 53,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2741304722,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 54,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2741304722,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 55,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1637700409,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 56,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1637700409,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 57,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1637700409,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 0,
+            "EventCardTrade": false,
+            "UID": 58,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 3,
+            "TradeEventCards": false,
+            "Choice": true,
+            "UID": 59,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1637700409,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27,
+                32,
+                14
+              ]
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                2,
+                5
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                18,
+                34
+              ]
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                13,
+                15
+              ]
+            },
+            "TraderIdx": 3,
+            "TradeeIdx": 0,
+            "CurrentProposerIdx": 3,
+            "OtherProposerIdx": 0,
+            "TradedEventCards": false,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 60,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27,
+                32,
+                14
+              ]
+            },
+            "TraderOwnedEventCardIDs": null,
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                2,
+                5
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                18,
+                34
+              ]
+            },
+            "TradeeOwnedEventCardIDs": null,
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                13,
+                15
+              ]
+            },
+            "TradeeIdx": 0,
+            "TradedEventCards": false,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 61,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 62,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 63,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 64,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1323022656,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 65,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2496894864,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 66,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2496894864,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 67,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 14
+            },
+            "FromLocationId": 51,
+            "ToLocationId": 24,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 68,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 69,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 70,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 71,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 72,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 400621483,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 73,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1053797,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 74,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3743181631,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                9
+              ]
+            },
+            "UID": 75,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3406027075,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 76,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3406027075,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 66,
+            "PlayTriggers": 1024,
+            "UID": 77,
+            "IsCancel": false,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 828247809,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectCardResolveEffectAction, Assembly-CSharp",
+            "ChoiceIdx": 1,
+            "UID": 78,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 33,
+            "UID": 79,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 80,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                25
+              ]
+            },
+            "UID": 81,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 82,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 49,
+            "PlayTriggers": 1024,
+            "UID": 83,
+            "IsCancel": false,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 84,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 85,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 86,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 87,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 88,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 89,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 90,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3554520418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 91,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1148748027,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 92,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3215580455,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                15
+              ]
+            },
+            "UID": 93,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3215580455,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                14
+              ]
+            },
+            "UID": 94,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1148748027,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 95,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1973174414,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 96,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3856701961,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                8
+              ]
+            },
+            "UID": 97,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1973174414,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 98,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 702094634,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 99,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 437565332,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                9
+              ]
+            },
+            "UID": 100,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 702094634,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 101,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 702094634,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PsychicBond, Assembly-CSharp",
+            "UID": 102,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 702094634,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 103,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 702094634,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 104,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1885039522,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 105,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1885039522,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 106,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 17
+            },
+            "FromLocationId": 24,
+            "ToLocationId": 42,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 107,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 108,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 109,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 110,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 111,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 584411363,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 112,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2096788535,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 113,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2096788535,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                18,
+                26
+              ]
+            },
+            "UID": 114,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3980773722,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 115,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1974842133,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 33,
+            "UID": 116,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1974842133,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                19
+              ]
+            },
+            "UID": 117,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 58,
+            "UID": 118,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                32
+              ]
+            },
+            "UID": 119,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 120,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 121,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 122,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 123,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 124,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 125,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 126,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 127,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 3,
+            "EventCardTrade": false,
+            "UID": 128,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 0,
+            "TradeEventCards": false,
+            "Choice": true,
+            "UID": 129,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1753911017,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                22,
+                27,
+                34
+              ]
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                0,
+                2
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                8,
+                29,
+                14
+              ]
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                5,
+                13
+              ]
+            },
+            "TraderIdx": 0,
+            "TradeeIdx": 3,
+            "CurrentProposerIdx": 0,
+            "OtherProposerIdx": 3,
+            "TradedEventCards": false,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 130,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                22,
+                27,
+                34
+              ]
+            },
+            "TraderOwnedEventCardIDs": null,
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                0,
+                2
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                8,
+                29,
+                14
+              ]
+            },
+            "TradeeOwnedEventCardIDs": null,
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                5,
+                13
+              ]
+            },
+            "TradeeIdx": 3,
+            "TradedEventCards": false,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                27
+              ]
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 131,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                8
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 132,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 133,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 134,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 0,
+            "EventCardTrade": true,
+            "UID": 135,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 2,
+            "TradeEventCards": true,
+            "Choice": true,
+            "UID": 136,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 979098336,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                41,
+                58
+              ]
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                53
+              ]
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIdx": 2,
+            "TradeeIdx": 0,
+            "CurrentProposerIdx": 2,
+            "OtherProposerIdx": 0,
+            "TradedEventCards": true,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 137,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": null,
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                41,
+                58
+              ]
+            },
+            "TraderOwnedRailTicketIDs": null,
+            "TradeeOwnedItemCardIDs": null,
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                53
+              ]
+            },
+            "TradeeOwnedRailTicketIDs": null,
+            "TradeeIdx": 0,
+            "TradedEventCards": true,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 138,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 139,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PsychicBond, Assembly-CSharp",
+            "UID": 140,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 141,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1750729422,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 142,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1327217224,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 143,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1327217224,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 144,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.VampireEncounterCardRef, Assembly-CSharp",
+              "ID": 22
+            },
+            "FromLocationId": 42,
+            "ToLocationId": 15,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 145,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 146,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 147,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 148,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 149,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 603320166,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 150,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1746008561,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                58
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 151,
+            "IsCancel": false,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2977693163,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectCardResolveEffectAction, Assembly-CSharp",
+            "ChoiceIdx": 0,
+            "UID": 152,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1746008561,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 153,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1746008561,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 154,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1746008561,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 155,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4060736046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 58,
+            "ToLocationId": 38,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 156,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4060736046,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": -595,
+            "PlayTriggers": 131072,
+            "UID": 157,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1683079908,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRail, Assembly-CSharp",
+            "UseRailTicket": true,
+            "FromLocationId": 34,
+            "ToLocationId": 42,
+            "TypeOfConnection": 2,
+            "RecordAction": true,
+            "UID": 158,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1861241602,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                14
+              ]
+            },
+            "UID": 159,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1683079908,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEncounterCardsAction, Assembly-CSharp",
+            "TargetedHunters": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                1
+              ]
+            },
+            "EncounterCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "LocationCardID": 41,
+            "MatureEffect": false,
+            "IsAmbush": true,
+            "UID": 160,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3954837878,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveBySea, Assembly-CSharp",
+            "FromLocationId": 33,
+            "ToLocationId": 63,
+            "TypeOfConnection": 4,
+            "RecordAction": true,
+            "UID": 161,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeItemCardAction, Assembly-CSharp",
+            "ItemCardID": 8,
+            "PlayTriggers": 1,
+            "UID": 162,
+            "IsCancel": false,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3928024008,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 58,
+            "ToLocationId": 38,
+            "TypeOfConnection": 1,
+            "RecordAction": false,
+            "UID": 163,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 164,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 165,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 166,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 167,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 168,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 169,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1949539886,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 170,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2943401731,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SearchAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 171,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1665888276,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeItemCardsAction, Assembly-CSharp",
+            "ItemCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                13,
+                11
+              ]
+            },
+            "PlayTriggers": 32,
+            "UID": 172,
+            "IsCancel": false,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 56446967,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEncounterCardAction, Assembly-CSharp",
+            "TargetedHunters": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                1
+              ]
+            },
+            "EncounterCardID": 17,
+            "LocationCardID": 41,
+            "MatureEffect": false,
+            "IsAmbush": false,
+            "UID": 173,
+            "IsCancel": false,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3279565842,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                0,
+                11
+              ]
+            },
+            "UID": 174,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2943401731,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 175,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3647675244,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 176,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 511661022,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                13
+              ]
+            },
+            "UID": 177,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3647675244,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 178,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3647675244,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 179,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3647675244,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 180,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3989299126,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 181,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3989299126,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 182,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 5
+            },
+            "FromLocationId": 15,
+            "ToLocationId": 36,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 183,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 184,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 185,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 186,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 187,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 188,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1824946211,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 38,
+            "UID": 189,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2144180931,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                1,
+                12
+              ]
+            },
+            "UID": 190,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3831935671,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 191,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1713706761,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveBySea, Assembly-CSharp",
+            "FromLocationId": 63,
+            "ToLocationId": 29,
+            "TypeOfConnection": 4,
+            "RecordAction": true,
+            "UID": 192,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeItemCardAction, Assembly-CSharp",
+            "ItemCardID": 8,
+            "PlayTriggers": 1,
+            "UID": 193,
+            "IsCancel": false,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2218311728,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 38,
+            "ToLocationId": 36,
+            "TypeOfConnection": 1,
+            "RecordAction": false,
+            "UID": 194,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2218311728,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEncounterCardsAction, Assembly-CSharp",
+            "TargetedHunters": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                3
+              ]
+            },
+            "EncounterCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                5
+              ]
+            },
+            "LocationCardID": 35,
+            "MatureEffect": false,
+            "IsAmbush": true,
+            "UID": 195,
+            "IsCancel": false,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1685168169,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterConfirmAmbushAction, Assembly-CSharp",
+            "UID": 196,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2218311728,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.RevealItemCardsAction, Assembly-CSharp",
+            "PlayerToRevealTo": 4,
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "UID": 197,
+            "IsCancel": true,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 198,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 199,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 200,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 201,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 202,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1315864576,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 203,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 204,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 205,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 206,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 207,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 208,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 209,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 210,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 211,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 212,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 287685421,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 213,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 64671635,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 39,
+            "UID": 214,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3211236583,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 3,
+            "CombatCardID": 6,
+            "UID": 215,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3437789099,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 216,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 939424979,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 38,
+            "UID": 217,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3066170611,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 3,
+            "CombatCardID": 9,
+            "UID": 218,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4015265940,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlottingSelectCardAction, Assembly-CSharp",
+            "ChosenCardID": 5,
+            "UID": 219,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2652187594,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 220,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1445981285,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 29,
+            "UID": 221,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3884049002,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 3,
+            "CombatCardID": 4,
+            "UID": 222,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2258234791,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 223,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3488284055,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 39,
+            "UID": 224,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 72901580,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 3,
+            "CombatCardID": 5,
+            "UID": 225,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3583943930,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.YesNoChoiceAction, Assembly-CSharp",
+            "Choice": true,
+            "UID": 226,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2230156257,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 227,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2230156257,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 228,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 229,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 230,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 231,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DefeatedPassAction, Assembly-CSharp",
+            "UID": 232,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 233,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 445126281,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 234,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3966546655,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 235,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3966546655,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConvertHideoutToLairAction, Assembly-CSharp",
+            "Hideout": {
+              "$type": "FuryOfDracula.Core.Hideout, Assembly-CSharp",
+              "LocationCardRef": {
+                "$type": "FuryOfDracula.Core.Cards.LocationCardRef, Assembly-CSharp",
+                "ID": 59
+              },
+              "EncounterCards": {
+                "$type": "System.Collections.Generic.List`1[[FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp]], mscorlib",
+                "$values": []
+              },
+              "DraculaCombatCard": null,
+              "HasRumourToken": false,
+              "IsLocationCardRevealed": true
+            },
+            "UID": 236,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3966546655,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceEncounterCardAction, Assembly-CSharp",
+            "HideoutIdx": 0,
+            "EncounterCardID": 20,
+            "HideoutIsLair": true,
+            "UID": 237,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3966546655,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 238,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3142818786,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 2
+            },
+            "FromLocationId": 36,
+            "ToLocationId": 60,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 239,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3142818786,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 240,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3142818786,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 241,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3142818786,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 242,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3142818786,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectHunterHospitalAction, Assembly-CSharp",
+            "HospitalLocationID": 34,
+            "UID": 243,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2969271780,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveToHospitalAction, Assembly-CSharp",
+            "UID": 244,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1899107882,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardCardsAction, Assembly-CSharp",
+            "ItemCardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                14,
+                8,
+                29
+              ]
+            },
+            "EventCardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "EncounterCardIds": null,
+            "RailTicketIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                5,
+                9
+              ]
+            },
+            "UID": 245,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1899107882,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 246,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1899107882,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 247,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1899107882,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 248,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 490401097,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 38,
+            "UID": 249,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1899107882,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                10,
+                5
+              ]
+            },
+            "UID": 250,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2835788968,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 251,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2835788968,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 45,
+            "PlayTriggers": 1024,
+            "UID": 252,
+            "IsCancel": false,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1880123868,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectEventCardCityTargetAction, Assembly-CSharp",
+            "NodeIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                51,
+                9
+              ]
+            },
+            "UID": 253,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 586483684,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 29,
+            "ToLocationId": 42,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 254,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveFromHospitalAction, Assembly-CSharp",
+            "FromLocationId": -1,
+            "ToLocationId": -1,
+            "TypeOfConnection": 0,
+            "RecordAction": true,
+            "UID": 255,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 256,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 257,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 258,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 259,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 260,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 261,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254852251,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PassAction, Assembly-CSharp",
+            "UID": 262,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1069241153,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.RestAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 263,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1069241153,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 1,
+            "EventCardTrade": false,
+            "UID": 264,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2372152650,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 2,
+            "TradeEventCards": false,
+            "Choice": true,
+            "UID": 265,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1069241153,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                17,
+                15,
+                13
+              ]
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                1,
+                7
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                23,
+                2,
+                33,
+                35
+              ]
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                3,
+                13
+              ]
+            },
+            "TraderIdx": 2,
+            "TradeeIdx": 1,
+            "CurrentProposerIdx": 2,
+            "OtherProposerIdx": 1,
+            "TradedEventCards": false,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 266,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2372152650,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                17,
+                15,
+                13
+              ]
+            },
+            "TraderOwnedEventCardIDs": null,
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                1,
+                7
+              ]
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                23,
+                2,
+                33,
+                35
+              ]
+            },
+            "TradeeOwnedEventCardIDs": null,
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                3,
+                13
+              ]
+            },
+            "TradeeIdx": 1,
+            "TradedEventCards": false,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 267,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2372152650,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 268,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2948263408,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 269,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2948263408,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 270,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2948263408,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 271,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2948263408,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 272,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2293141427,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 273,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2293141427,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConvertHideoutToLairAction, Assembly-CSharp",
+            "Hideout": {
+              "$type": "FuryOfDracula.Core.Hideout, Assembly-CSharp",
+              "LocationCardRef": {
+                "$type": "FuryOfDracula.Core.Cards.LocationCardRef, Assembly-CSharp",
+                "ID": 50
+              },
+              "EncounterCards": {
+                "$type": "System.Collections.Generic.List`1[[FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp]], mscorlib",
+                "$values": [
+                  {
+                    "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+                    "ID": 9
+                  }
+                ]
+              },
+              "DraculaCombatCard": null,
+              "HasRumourToken": false,
+              "IsLocationCardRevealed": true
+            },
+            "UID": 274,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2293141427,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceEncounterCardAction, Assembly-CSharp",
+            "HideoutIdx": 0,
+            "EncounterCardID": 11,
+            "HideoutIsLair": true,
+            "UID": 275,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2293141427,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 276,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 961454436,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaUsePowerCardAction, Assembly-CSharp",
+            "PowerCardID": 74,
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.LocationCardRef, Assembly-CSharp",
+              "ID": 58
+            },
+            "FromLocationId": 0,
+            "ToLocationId": 0,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 277,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 961454436,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceEncounterCardAction, Assembly-CSharp",
+            "HideoutIdx": 0,
+            "EncounterCardID": 26,
+            "HideoutIsLair": false,
+            "UID": 278,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 961454436,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 279,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 961454436,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 280,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 961454436,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 281,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 437023416,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 282,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 437023416,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 283,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2754511636,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 38,
+            "ToLocationId": 59,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 284,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2754511636,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEncounterCardsAction, Assembly-CSharp",
+            "TargetedHunters": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                0
+              ]
+            },
+            "EncounterCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                26
+              ]
+            },
+            "LocationCardID": 74,
+            "MatureEffect": false,
+            "IsAmbush": true,
+            "UID": 285,
+            "IsCancel": false,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 840779996,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterConfirmAmbushAction, Assembly-CSharp",
+            "UID": 286,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1540896244,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 36,
+            "PlayTriggers": 8192,
+            "UID": 287,
+            "IsCancel": false,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2244659241,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardEncounterCardAction, Assembly-CSharp",
+            "EncounterCardID": 26,
+            "LocationCardID": 74,
+            "UID": 288,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2754511636,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": -595,
+            "PlayTriggers": 131072,
+            "UID": 289,
+            "IsCancel": true,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 67384308,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRail, Assembly-CSharp",
+            "UseRailTicket": true,
+            "FromLocationId": 42,
+            "ToLocationId": 7,
+            "TypeOfConnection": 2,
+            "RecordAction": true,
+            "UID": 290,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2161037420,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                13
+              ]
+            },
+            "UID": 291,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3620972916,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 292,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3620972916,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                13
+              ]
+            },
+            "UID": 293,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 294,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                28
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                59
+              ]
+            },
+            "UID": 295,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 296,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 297,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 298,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 299,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 300,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1613003160,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 301,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3225157962,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 302,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3225157962,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 303,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3225157962,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 304,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3225157962,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 305,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3225157962,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmCombatCancelAction, Assembly-CSharp",
+            "UID": 306,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 490795214,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                53
+              ]
+            },
+            "PlayTriggers": 16384,
+            "UID": 307,
+            "IsCancel": false,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 490795214,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfrimPreCombatCardsAction, Assembly-CSharp",
+            "UID": 308,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 530394498,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 40,
+            "UID": 309,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 328185461,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 3,
+            "UID": 310,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3482138222,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectCombatCardEffectTargetAction, Assembly-CSharp",
+            "TargetsIdx": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                0
+              ]
+            },
+            "UID": 311,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1465707678,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 312,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 678851440,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 22,
+            "UID": 313,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 422042960,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 7,
+            "UID": 314,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2909985618,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                22
+              ]
+            },
+            "UID": 315,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3890385275,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 316,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3361329711,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 38,
+            "UID": 317,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 998217705,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 6,
+            "UID": 318,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2153533005,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 319,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3612848355,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 27,
+            "UID": 320,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2803688649,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 4,
+            "UID": 321,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4153719805,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 322,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 732558465,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 34,
+            "UID": 323,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1167011581,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 0,
+            "UID": 324,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1167011581,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.YesNoChoiceAction, Assembly-CSharp",
+            "Choice": false,
+            "UID": 325,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 299489418,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 326,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2999137942,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.HunterSelectCombatCardAction, Assembly-CSharp",
+            "CombatCardID": 38,
+            "UID": 327,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254289603,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSelectCombatOptionsAction, Assembly-CSharp",
+            "EngagedHunterIdx": 0,
+            "CombatCardID": 8,
+            "UID": 328,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1254289603,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.YesNoChoiceAction, Assembly-CSharp",
+            "Choice": true,
+            "UID": 329,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2804911824,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.CombatRoundConcludedMarker, Assembly-CSharp",
+            "UID": 330,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 919595883,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.RestAction, Assembly-CSharp",
+            "LocationId": 59,
+            "UID": 331,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4221468340,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 332,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4221468340,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 333,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4221468340,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeRequestAction, Assembly-CSharp",
+            "TradedPlayerIdx": 0,
+            "EventCardTrade": true,
+            "UID": 334,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1587201137,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmTradeAction, Assembly-CSharp",
+            "TraderPlayerIdx": 2,
+            "TradeEventCards": true,
+            "Choice": true,
+            "UID": 335,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4221468340,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeProposalAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                69
+              ]
+            },
+            "TraderOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedItemCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                41
+              ]
+            },
+            "TradeeOwnedRailTicketIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIdx": 2,
+            "TradeeIdx": 0,
+            "CurrentProposerIdx": 2,
+            "OtherProposerIdx": 0,
+            "TradedEventCards": true,
+            "FirstProposalMade": false,
+            "TradeAccepted": true,
+            "IsCancel": false,
+            "TraderOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOwnedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TradeeOfferedRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "LastProposerIdx": -1,
+            "UID": 336,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1587201137,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeAction, Assembly-CSharp",
+            "TraderOwnedItemCardIDs": null,
+            "TraderOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                69
+              ]
+            },
+            "TraderOwnedRailTicketIDs": null,
+            "TradeeOwnedItemCardIDs": null,
+            "TradeeOwnedEventCardIDs": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                41
+              ]
+            },
+            "TradeeOwnedRailTicketIDs": null,
+            "TradeeIdx": 0,
+            "TradedEventCards": true,
+            "DeclinedTrade": false,
+            "CardsExchanged": true,
+            "TraderIncomingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderIncomingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "TraderOutgoingRailTickets": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": []
+            },
+            "UID": 337,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1587201137,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.TradeConcludedMarker, Assembly-CSharp",
+            "UID": 338,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 978928798,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ReserveRailTicketAction, Assembly-CSharp",
+            "UID": 339,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 978928798,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": []
+            },
+            "UID": 340,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 978928798,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 341,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 978928798,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 342,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4157708627,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaSlideTrailAction, Assembly-CSharp",
+            "UID": 343,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4157708627,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConvertHideoutToLairAction, Assembly-CSharp",
+            "Hideout": {
+              "$type": "FuryOfDracula.Core.Hideout, Assembly-CSharp",
+              "LocationCardRef": {
+                "$type": "FuryOfDracula.Core.Cards.LocationCardRef, Assembly-CSharp",
+                "ID": 23
+              },
+              "EncounterCards": {
+                "$type": "System.Collections.Generic.List`1[[FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp]], mscorlib",
+                "$values": [
+                  {
+                    "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+                    "ID": 14
+                  }
+                ]
+              },
+              "DraculaCombatCard": null,
+              "HasRumourToken": false,
+              "IsLocationCardRevealed": false
+            },
+            "UID": 344,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4157708627,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceEncounterCardAction, Assembly-CSharp",
+            "HideoutIdx": 1,
+            "EncounterCardID": 0,
+            "HideoutIsLair": true,
+            "UID": 345,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4157708627,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 346,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4241937071,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaMoveByRoad, Assembly-CSharp",
+            "LocationAttachedCard": {
+              "$type": "FuryOfDracula.Core.Cards.EncounterCardRef, Assembly-CSharp",
+              "ID": 18
+            },
+            "FromLocationId": 59,
+            "ToLocationId": 49,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 347,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4241937071,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PlaceRumourTokenAction, Assembly-CSharp",
+            "TrailIdx": -1,
+            "UID": 348,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4241937071,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "PlayTriggers": 64,
+            "UID": 349,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4241937071,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DraculaPassPhaseAction, Assembly-CSharp",
+            "UID": 350,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1689334008,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardsAction, Assembly-CSharp",
+            "EventCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                68,
+                62,
+                51
+              ]
+            },
+            "PlayTriggers": 1,
+            "UID": 351,
+            "IsCancel": false,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1689334008,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDawnAction, Assembly-CSharp",
+            "UID": 352,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3854971264,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 34,
+            "UID": 353,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3854971264,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 44,
+            "PlayTriggers": 1024,
+            "UID": 354,
+            "IsCancel": false,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 982339585,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SelectEventCardCityTargetAction, Assembly-CSharp",
+            "NodeIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                49,
+                53
+              ]
+            },
+            "UID": 355,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3854971264,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                28
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                59
+              ]
+            },
+            "UID": 356,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3854971264,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SetHunterRevealedCardsAction, Assembly-CSharp",
+            "RevealedItemCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                28
+              ]
+            },
+            "RevealedEventCards": {
+              "$type": "System.Collections.Generic.List`1[[System.Int32, mscorlib]], mscorlib",
+              "$values": [
+                59
+              ]
+            },
+            "UID": 357,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3838938245,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 42,
+            "UID": 358,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1350810577,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardItemCardAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                15
+              ]
+            },
+            "UID": 359,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1678139989,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeItemCardAction, Assembly-CSharp",
+            "ItemCardID": 6,
+            "PlayTriggers": 1,
+            "UID": 360,
+            "IsCancel": false,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 4095382303,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 42,
+            "ToLocationId": 41,
+            "TypeOfConnection": 1,
+            "RecordAction": false,
+            "UID": 361,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1678139989,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 59,
+            "UID": 362,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1678139989,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 33,
+            "PlayTriggers": 1024,
+            "UID": 363,
+            "IsCancel": false,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3486293700,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRoad, Assembly-CSharp",
+            "FromLocationId": 59,
+            "ToLocationId": 49,
+            "TypeOfConnection": 1,
+            "RecordAction": true,
+            "UID": 364,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3486293700,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEncounterCardsAction, Assembly-CSharp",
+            "TargetedHunters": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                0
+              ]
+            },
+            "EncounterCardIDs": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                -595
+              ]
+            },
+            "LocationCardID": 48,
+            "MatureEffect": false,
+            "IsAmbush": true,
+            "UID": 365,
+            "IsCancel": true,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3364089356,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRail, Assembly-CSharp",
+            "UseRailTicket": true,
+            "FromLocationId": 34,
+            "ToLocationId": 42,
+            "TypeOfConnection": 2,
+            "RecordAction": true,
+            "UID": 366,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 554809532,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                14
+              ]
+            },
+            "UID": 367,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2092889358,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 26,
+            "PlayTriggers": 131072,
+            "UID": 368,
+            "IsCancel": false,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3411805695,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.DiscardRailTicketAction, Assembly-CSharp",
+            "CardIds": {
+              "$type": "System.Int32[], mscorlib",
+              "$values": [
+                3
+              ]
+            },
+            "UID": 369,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 165688393,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.MoveByRail, Assembly-CSharp",
+            "UseRailTicket": false,
+            "FromLocationId": 7,
+            "ToLocationId": 53,
+            "TypeOfConnection": 3,
+            "RecordAction": false,
+            "UID": 370,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2092889358,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.SupplyAction, Assembly-CSharp",
+            "LocationId": 53,
+            "UID": 371,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 2092889358,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.PhaseConcludedMarker, Assembly-CSharp",
+            "UID": 372,
+            "PlayerIdx": -1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1297047875,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 373,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1297047875,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 374,
+            "PlayerIdx": 1
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1297047875,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 375,
+            "PlayerIdx": 2
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1297047875,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 376,
+            "PlayerIdx": 3
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 1297047875,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.ConfirmDuskAction, Assembly-CSharp",
+            "UID": 377,
+            "PlayerIdx": 4
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 3487989930,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.InvokeEventCardAction, Assembly-CSharp",
+            "EventCardID": 41,
+            "PlayTriggers": 536870912,
+            "UID": 378,
+            "IsCancel": false,
+            "PlayerIdx": 0
+          }
+        },
+        {
+          "$type": "FuryOfDracula.Core.GameActionLog+ActionLogEntry, Assembly-CSharp",
+          "ResultingHash": 0,
+          "Action": {
+            "$type": "FuryOfDracula.Core.GameActions.GameOverMarker, Assembly-CSharp",
+            "UID": -1,
+            "PlayerIdx": -1
+          }
+        }
+      ]
+    },
+    "Size": 380
+  },
+  "DraculaMarkerNodeIds": {
+    "$type": "System.Int32[], mscorlib",
+    "$values": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "BuildVersion": 0,
+  "SaveVersion": 40,
+  "Thumbnail": null,
+  "Identifier": "85dfdb51-7075-4c04-bcfa-fc2f73e317d1"
+}
