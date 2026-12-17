@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T18:30:47Z",
- "count": 61,
+ "generated": "2026-12-17T20:48:26Z",
+ "count": 62,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -222,6 +222,39 @@
   }
  },
  "games": [
+  {
+   "id": "20261217T204656Z-9db3e511",
+   "received_at_utc": "2026-12-17T20:46:56.155Z",
+   "database": "casual",
+   "file": "Scotsword_Vs_Dracula_Modded_2026-12-17_20-46-56.fod",
+   "hunters": "Scotsword",
+   "dracula": "Dracula",
+   "winner_side": "Hunters",
+   "winner_players": "Scotsword",
+   "loser_players": "Dracula",
+   "influence": 3,
+   "dracula_health": 0,
+   "dracula_max_health": 20,
+   "days_completed": 14,
+   "score": -12,
+   "game_type": "Local",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Trail slides before Dracula moves",
+   "mod_house_rules": "Bites score influence; Revised Consecrated Ground; Manchester becomes Whitby; Sister Agatha damage 1; Long Night at dawn or dusk; Bitten hunters carry one ticket (Mina too); Heavenly Host range 2; Great Strength only at your location; Advanced Dracula AI; Heroic Leap damage limited by your health; Dracula mulligans his opening hand; Dracula additional health 5; Dracula starting damage 5; Rifle does not clear Rats; Dark Call damage 1; Galatz becomes a port; Customs Search on entering a land region; Empowered Devilish Power; Heavenly Host discarded against Great Wolf; Mini VL Blood Transfusion; Revised Dark Call; Bodyguards enlarge Dracula's combat hand; Revised Good Luck; Reshuffle Weapon Combat Cancels; Trail Clearing Crucifixes; Hired Scouts playable as an action; Heavenly Host discarded against Desecrated Soil; Matured Spy always discards tickets; Misdirect can target sea locations; Garlic Wreath only discarded by Claws",
+   "has_ai": true,
+   "save_version": 40,
+   "mod_version": "0.138.0",
+   "config_code": "F6ED55",
+   "preset": "Modded",
+   "identifier": "85b60934-7ea5-4ce0-97a8-ce8925c5b946",
+   "log_sha256": "686f93697de4799713115a7adbeacfaa7eace252d89dc4c6b835f83030bc34d7",
+   "ended_at_utc": "2026-12-17T20:46:30Z",
+   "action_count": 596,
+   "hunter_player_ids": "",
+   "dracula_player_id": "",
+   "tournament": "",
+   "rating": null
+  },
   {
    "id": "20261212T041012Z-0f31b7eb",
    "received_at_utc": "2026-12-12T04:10:12.956Z",
