@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T11:07:26Z",
- "count": 63,
+ "generated": "2026-12-31T17:50:52Z",
+ "count": 64,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -222,6 +222,39 @@
   }
  },
  "games": [
+  {
+   "id": "20261231T174942Z-fef197ca",
+   "received_at_utc": "2026-12-31T17:49:42.907Z",
+   "database": "casual",
+   "file": "Jbphilly_Vs_Dracula_Modded_2026-12-31_17-49-42.fod",
+   "hunters": "jbphilly",
+   "dracula": "Dracula",
+   "winner_side": "Hunters",
+   "winner_players": "jbphilly",
+   "loser_players": "Dracula",
+   "influence": 8,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 24,
+   "score": -5,
+   "game_type": "Local",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Trail slides before Dracula moves",
+   "mod_house_rules": "Revised Consecrated Ground; Manchester becomes Whitby; Sister Agatha damage 1; Long Night at dawn or dusk; Advanced Dracula AI; Dracula mulligans his opening hand; Galatz becomes a port; Empowered Devilish Power; Revised Dark Call; Bodyguards enlarge Dracula's combat hand; Revised Good Luck; Hired Scouts playable as an action; Garlic Wreath only discarded by Claws",
+   "has_ai": true,
+   "save_version": 40,
+   "mod_version": "0.138.0",
+   "config_code": "F6ED55",
+   "preset": "Modded",
+   "identifier": "cb50e1e5-8cb0-44df-8d5e-c6f1fbd30ce8",
+   "log_sha256": "b9ef0ae3013d5d52eb2bc01e55872e5030873c0d94372d535ef711dad3a48f6b",
+   "ended_at_utc": "2026-12-31T17:49:35Z",
+   "action_count": 1130,
+   "hunter_player_ids": "",
+   "dracula_player_id": "",
+   "tournament": "",
+   "rating": null
+  },
   {
    "id": "20261226T015711Z-619eae5b",
    "received_at_utc": "2026-12-26T01:57:11.105Z",
