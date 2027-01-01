@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T17:30:51Z",
- "count": 64,
+ "generated": "2027-01-01T23:23:46Z",
+ "count": 65,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -52,6 +52,18 @@
     "wins": 1,
     "losses": 3,
     "last_played": "2026-11-25T22:24:16Z"
+   },
+   {
+    "key": "6e9f4090d4fc:Snuffaluffagus",
+    "name": "Snuffaluffagus",
+    "shown": "Snuffaluffagus",
+    "rating": 1393.91,
+    "deviation": 383.76,
+    "volatility": 0.089995,
+    "games": 1,
+    "wins": 0,
+    "losses": 1,
+    "last_played": "2027-01-01T23:22:22Z"
    },
    {
     "key": "2083b0699f51:Azaghal8",
@@ -131,13 +143,13 @@
     "key": "4de19fba3bc7:RToWin",
     "name": "RToWin",
     "shown": "RToWin",
-    "rating": 1866.18,
-    "deviation": 237.99,
-    "volatility": 0.090015,
-    "games": 7,
-    "wins": 6,
+    "rating": 1905.97,
+    "deviation": 229.92,
+    "volatility": 0.090012,
+    "games": 8,
+    "wins": 7,
     "losses": 1,
-    "last_played": "2026-12-02T16:03:33Z"
+    "last_played": "2027-01-01T23:22:22Z"
    },
    {
     "key": "6e9f4090d4fc:Snuffaluffagus",
@@ -222,6 +234,48 @@
   }
  },
  "games": [
+  {
+   "id": "20270101T232222Z-56ef3930",
+   "received_at_utc": "2027-01-01T23:22:22.060Z",
+   "database": "casual",
+   "file": "Rtowin_Vs_Snuffaluffagus_Modded_2027-01-01_23-22-22.fod",
+   "hunters": "RToWin",
+   "dracula": "Snuffaluffagus",
+   "winner_side": "Hunters",
+   "winner_players": "RToWin",
+   "loser_players": "Snuffaluffagus",
+   "influence": 1,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 12,
+   "score": -14,
+   "game_type": "Network",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Dark Call draws an event card; Trail slides before Dracula moves",
+   "mod_house_rules": "Revised Consecrated Ground",
+   "has_ai": false,
+   "save_version": 40,
+   "mod_version": "0.139.0",
+   "config_code": "511AD9",
+   "preset": "Modded",
+   "identifier": "e121fa0b-16ce-4673-b442-c7b84e5775c1",
+   "log_sha256": "9877ec829e4b2b956027c5c9efc27bbd6d6ca758df194c0ee8fc946cdbefcc13",
+   "ended_at_utc": "2027-01-01T23:17:27Z",
+   "action_count": 556,
+   "hunter_player_ids": "4de19fba3bc7",
+   "dracula_player_id": "6e9f4090d4fc",
+   "tournament": "",
+   "rating": {
+    "dracula": [
+     1500.0,
+     1393.91
+    ],
+    "hunter": [
+     1866.18,
+     1905.97
+    ]
+   }
+  },
   {
    "id": "20261231T174942Z-fef197ca",
    "received_at_utc": "2026-12-31T17:49:42.907Z",
