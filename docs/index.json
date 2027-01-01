@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T23:25:56Z",
- "count": 65,
+ "generated": "2027-01-01T23:29:35Z",
+ "count": 66,
  "tournaments": [
   {
    "name": "LoD 2027 Knockout",
@@ -234,6 +234,39 @@
   }
  },
  "games": [
+  {
+   "id": "20270101T232813Z-bfdd475f",
+   "received_at_utc": "2027-01-01T23:28:13.669Z",
+   "database": "casual",
+   "file": "Geo_Scotsword_Vs_Arukimania_VanillaPlus_2027-01-01_23-28-13.fod",
+   "hunters": "Geo_ & Scotsword",
+   "dracula": "Arukimania",
+   "winner_side": "Hunters",
+   "winner_players": "Geo_ & Scotsword",
+   "loser_players": "Arukimania",
+   "influence": 1,
+   "dracula_health": 0,
+   "dracula_max_health": 15,
+   "days_completed": 20,
+   "score": -14,
+   "game_type": "Network",
+   "advanced_rules": "Power cards: all; Free placement; Rumour tokens; Lairs",
+   "house_rules": "Dark Call draws an event card; Trail slides before Dracula moves",
+   "mod_house_rules": "",
+   "has_ai": false,
+   "save_version": 40,
+   "mod_version": "0.139.0",
+   "config_code": "02E8FD",
+   "preset": "Vanilla+",
+   "identifier": "613470da-01e0-4c16-8370-cc446e63caab",
+   "log_sha256": "87429ac1a4801979cee4761af9400d6903b5fe81713638c8a97a39711961b9d7",
+   "ended_at_utc": "2027-01-01T23:28:00Z",
+   "action_count": 964,
+   "hunter_player_ids": "7943899353ba & 35244537e502",
+   "dracula_player_id": "9684ea064f73",
+   "tournament": "",
+   "rating": null
+  },
   {
    "id": "20270101T232222Z-56ef3930",
    "received_at_utc": "2027-01-01T23:22:22.060Z",
